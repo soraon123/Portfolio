@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode - Behance-Inspired Soft Editorial */
+    --bg: #F3F2F0;
+    --section-bg: #E9E7E4;
+    --card: #FFFFFF;
+    --sidebar: #DDE3EA;
+    --heading: #2C3440;
+    --body: #5C6672;
+    --secondary: #8C949D;
+    --accent: #4C6A92;
+    --accent-hover: #6A82B8;
+    --accent-active: #3D587A;
+  }
+
+  .dark {
+    /* Dark Mode - Cinematic Editorial */
+    --bg: #11161C;
+    --section-bg: #1B222B;
+    --card: #232B36;
+    --sidebar: #1E2630;
+    --heading: #E4E7EB;
+    --body: #B5BDC6;
+    --secondary: #7C8794;
+    --accent: #7C96C9;
+    --accent-hover: #92A8D6;
+    --accent-active: #5F77A8;
+  }
+
+  * {
+    @apply transition-colors duration-300;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[var(--bg)] text-[var(--body)] font-body;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading text-[var(--heading)];
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-[var(--accent)] to-[var(--accent-hover)] bg-clip-text text-transparent;
+  }
+}
